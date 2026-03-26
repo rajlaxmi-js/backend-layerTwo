@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backend Chronicles — Layer 02</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="page-title">Backend Chronicles — Layer 02</h1>
+
+<div class="post-card">
+  <div class="post-header">
+    <span class="badge-layer">Layer 02</span>
+    <div class="header-text">
+      <h2>You type google.com and hit Enter.<br>What actually happens next?</h2>
+      <p class="series-name">Backend Chronicles · Browser Request & DNS</p>
+    </div>
+  </div>
+
+  <div class="post-body">
+
+    <p class="hook">
+      Your browser doesn't magically know where Google lives.<br>
+      It has to <strong>ask for directions</strong> — every single time.<br><br>
+      Here's the 5-step journey that happens in under 200ms.<br>
+      Most developers can't name all 5. Can you?
+    </p>
+
+    <!-- URL BAR -->
+    <div class="url-bar">
+      <div class="url-dots">
+        <div class="url-dot d1"></div>
+        <div class="url-dot d2"></div>
+        <div class="url-dot d3"></div>
+      </div>
+      <div class="url-text">https://<span>google.com</span></div>
+      <div class="url-cursor"></div>
+    </div>
+
+    <!-- STEPS -->
+    <p class="section-label label-pink">// The 5-step journey</p>
+    <div class="steps-grid">
+      <div class="step-card s1">
+        <span class="step-num">01</span>
+        <div class="step-icon">🧠</div>
+        <div class="step-title">Cache Check</div>
+        <div class="step-desc">"Do I already know this IP?" Browser checks memory first.</div>
+      </div>
+      <div class="step-card s2">
+        <span class="step-num">02</span>
+        <div class="step-icon">📖</div>
+        <div class="step-title">DNS Lookup</div>
+        <div class="step-desc">Internet's phone book. Converts google.com → IP address.</div>
+      </div>
+      <div class="step-card s3">
+        <span class="step-num">03</span>
+        <div class="step-icon">🤝</div>
+        <div class="step-title">TCP Handshake</div>
+        <div class="step-desc">Browser & server confirm the connection in 3 steps.</div>
+      </div>
+      <div class="step-card s4">
+        <span class="step-num">04</span>
+        <div class="step-icon">🔒</div>
+        <div class="step-title">TLS / HTTPS</div>
+        <div class="step-desc">Encrypts the connection. No one can spy on your data.</div>
+      </div>
+      <div class="step-card s5">
+        <span class="step-num">05</span>
+        <div class="step-icon">📨</div>
+        <div class="step-title">HTTP Request</div>
+        <div class="step-desc">Browser requests the page. Server sends it back. Done ✅</div>
+      </div>
+    </div>
+
+    <!-- STORY -->
+    <div class="story-block">
+      <div class="quote-tag">// Real-life analogy</div>
+      Think of it like ordering from a new restaurant 🗺️<br><br>
+      You don't know the address → you ask <strong>Google Maps (DNS)</strong><br>
+      Maps gives you the address → you navigate there <strong>(TCP connection)</strong><br>
+      You enter a secured building → staff verify you <strong>(TLS handshake)</strong><br>
+      You place your order → food arrives ✅ <strong>(HTTP request + response)</strong><br><br>
+      All of this — <strong>under 200 milliseconds.</strong>
+    </div>
+
+    <!-- TAKEAWAYS -->
+    <p class="section-label label-amber">// Key takeaways</p>
+    <ul class="takeaway-list">
+      <li>DNS is the internet's phone book — it converts names to IP addresses</li>
+      <li>TCP handshake is a 3-step "hello" before any data is sent</li>
+      <li>HTTPS = HTTP + TLS encryption — your data is safe</li>
+      <li>This entire process runs every time you visit any website</li>
+    </ul>
+
+    <!-- CTA -->
+    <div class="cta-block">
+      <strong>If this blew your mind —</strong><br>
+      Drop a 🌐 in the comments.<br>
+      Follow for Layer 03 → <em>DNS explained in full detail — the internet's phone book.</em><br>
+      (It's more complex than you think, but I'll make it simple.)
+    </div>
+
+    <!-- HASHTAGS -->
+    <div class="hashtags">
+      <span class="hashtag">#BackendChronicles</span>
+      <span class="hashtag">#Layer02</span>
+      <span class="hashtag">#DNS</span>
+      <span class="hashtag">#HTTP</span>
+      <span class="hashtag">#TCP</span>
+      <span class="hashtag">#WebDevelopment</span>
+      <span class="hashtag">#BackendDevelopment</span>
+      <span class="hashtag">#LearnToCode</span>
+      <span class="hashtag">#TechSimplified</span>
+      <span class="hashtag">#100DaysOfCode</span>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
